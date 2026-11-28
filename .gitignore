@@ -1,0 +1,19 @@
+# Secrets
+.env
+
+# Audio data (dataset lives on Hugging Face Hub; raw/sep are rebuilt by collect.py + clean.py)
+raw/
+sep/
+dataset/
+models/
+*.wav
+*.mp3
+*.mpeg
+
+# Environments / tools installed by setup
+.venv/
+applio/
+
+# Logs
+*_log.txt
+__pycache__/
